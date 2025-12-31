@@ -1,0 +1,9 @@
+{
+  "name": "DI-CORE AI",
+  "description": "A multi-functional AI platform featuring specialized agents, media generation, and high-fidelity multimodal interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
